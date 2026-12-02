@@ -193,7 +193,9 @@ def extract_embeddings(lang, tokenizer, model, model_key="distilmbert", ctx_size
         if final is None:
             final = {k: [] for k in embs}
         for layer in embs:
-            final[layer].append(embs[layer][-1])
+            # (CHANGED) memory fix: .copy() stores only the last word's embedding, so each window's array can be freed,
+            # otherwise mGPT would run out of RAM on Tamil in free Google Colab
+            final[layer].append(embs[layer][-1].copy())
     return {k: np.array(v) for k, v in final.items()}
 
 def load_model(model_key):
@@ -269,7 +271,9 @@ def preproc_align(lang, embeddings):
 # ---------------------------------------------------------------------------------------------------------
 # Encoding models (fit_encoding.py)
 # ---------------------------------------------------------------------------------------------------------
-BACKEND = "numpy"
+# (CHANGED) keeps the backend chosen with set_backend() when the notebook reloads this module (importlib.reload),
+# otherwise BACKEND is reset to "numpy" and _fit_predict falls back to its much slower numpy branch
+BACKEND = globals().get("BACKEND", "numpy")
 
 
 def set_backend(name=None):
