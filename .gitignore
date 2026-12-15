@@ -6,6 +6,25 @@
 **/embeddings/**
 **/embeddings_*/**
 demo/cache/
+/annotations/study_i/.cache/
+/annotations/study_i/valence/.local/
+/runs/study_i/
+
+# Historical Study I reports. Immutable definitions live in study_i_configs.
+/annotations/study_i/*.csv
+/annotations/study_i/run_manifest.json
+/annotations/study_i/temporal/**/*.csv
+/annotations/study_i/temporal/**/*.json
+/annotations/study_i/brain_encoding/baseline/**/*.csv
+/annotations/study_i/brain_encoding/baseline/**/*.json
+/annotations/study_i/brain_encoding/linguistic_analysis/**/*.csv
+/annotations/study_i/brain_encoding/linguistic_analysis/**/*.json
+/annotations/study_i/valence/**/*.csv
+/annotations/study_i/valence/**/*.json
+/annotations/study_i/validation/pos/**/*.csv
+/annotations/study_i/validation/pos/**/*.json
+/docs/STUDY_I_ENCODING_READINESS.md
+/docs/STUDY_I_POS_VALENCE_EXPERIMENT_LOG.md
 
 # audio stimuli and large source files: distributed as GitHub release assets (python download_data.py)
 sound_data/**

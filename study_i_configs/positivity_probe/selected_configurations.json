@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "primary": "VAL-7D",
+  "benchmark_sha256": "21d7f24e0a96a4b51464b1aea243693625cb81410c16119817779c2e295cbccc",
+  "split_sha256": "f0ef9d70ad144f273bfbe6319956e78e15dbcda03eec02afa91db8ef6bc07c8d",
+  "development_evaluable": 800,
+  "development_total": 800,
+  "criterion": "unweighted mean of five clipped validation MAEs; ties favor lower layer, then lower alpha",
+  "selected": [
+    {
+      "method": "VAL-7A",
+      "layer": null,
+      "alpha": null,
+      "mean_validation_mae": 1.0531449578733691
+    },
+    {
+      "method": "VAL-7B",
+      "layer": null,
+      "alpha": 1,
+      "mean_validation_mae": 1.0223105907526766
+    },
+    {
+      "method": "VAL-7C",
+      "layer": null,
+      "alpha": null,
+      "mean_validation_mae": 0.7241685611016987
+    },
+    {
+      "method": "VAL-7D",
+      "layer": 8,
+      "alpha": 10,
+      "mean_validation_mae": 0.6987652175515169
+    },
+    {
+      "method": "VAL-7E",
+      "layer": 8,
+      "alpha": 100,
+      "mean_validation_mae": 0.8484096638067651
+    }
+  ],
+  "alpha_grid": [
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "layers": [
+    4,
+    8,
+    12
+  ],
+  "prediction_bounds": [
+    1,
+    7
+  ]
+}

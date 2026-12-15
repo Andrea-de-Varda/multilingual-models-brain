@@ -1,0 +1,33 @@
+{
+  "benchmark_sha256": "21d7f24e0a96a4b51464b1aea243693625cb81410c16119817779c2e295cbccc",
+  "benchmark_count": 1000,
+  "benchmark_id": "zero-based row index in checksum-verified CSV",
+  "configuration": {
+    "seed": 42,
+    "test_group_fraction": 0.2,
+    "development_folds": 5,
+    "normalization": "Unicode NFKC, casefold, replace punctuation with spaces, collapse whitespace",
+    "similarity": "binary L2-normalized character 3–5 gram counts with boundary padding (char_wb)",
+    "threshold_inclusive": 0.8,
+    "grouping": "connected components; smallest positional ID names group",
+    "splitter": "GroupShuffleSplit; unshuffled GroupKFold in development"
+  },
+  "split_sha256": "f0ef9d70ad144f273bfbe6319956e78e15dbcda03eec02afa91db8ef6bc07c8d",
+  "grouping_pairs_sha256": "ba56b9a8025caf0700c38421d4bc53119f0fc3a916b59f792002f68e72709261",
+  "group_size_histogram": {
+    "1": 1000
+  },
+  "near_duplicate_edges": 0,
+  "normalized_duplicate_edges": 0,
+  "partition_sizes": {
+    "development": 800,
+    "test": 200
+  },
+  "development_fold_sizes": {
+    "0": 160,
+    "1": 160,
+    "2": 160,
+    "3": 160,
+    "4": 160
+  }
+}
