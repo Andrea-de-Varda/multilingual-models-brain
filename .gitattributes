@@ -1,0 +1,7 @@
+# The Study I replay verifies these immutable artifacts byte for byte.
+/study_i_configs/positivity_probe/benchmark_split.csv -text
+/study_i_configs/positivity_probe/grouping_pairs.csv -text
+/study_i_configs/positivity_probe/split_manifest.json -text
+/study_i_configs/positivity_probe/selected_configurations.json -text
+/study_i_configs/brain_encoding/fold_assignments.csv -text
+/study_i_configs/pos_valence/analysis_spec.json -text

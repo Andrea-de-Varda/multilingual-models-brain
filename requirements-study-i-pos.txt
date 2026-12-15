@@ -1,0 +1,3 @@
+# Add to the documented Python 3.11 encoding environment after installing PyTorch.
+stanza==1.11.0
+emoji==2.16.0
